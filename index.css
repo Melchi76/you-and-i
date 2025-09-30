@@ -1,0 +1,15 @@
+.hero-sec
+{
+    background: linear-gradient(
+        to right,
+        red,
+        yellow
+    );
+    height: 400px;
+    place-content: center;
+}
+
+.class
+{
+    height: 37px;
+}
